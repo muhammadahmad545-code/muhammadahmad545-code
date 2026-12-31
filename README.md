@@ -20,7 +20,7 @@ Associate Software Engineer at **DocNow EHR**, working on healthcare software. S
 | **[Realtime Chat](https://github.com/muhammadahmad545-code/realtime-chat-ui)** | **Live web chat** for phone and computer: groups, voice and video calls, status, polls, games and shared bills. No email address needed. [Server code](https://github.com/muhammadahmad545-code/realtime-chat-api). **[Try it](https://the-realtime-chat.pages.dev)** | React, TypeScript, NestJS, Socket.IO, MongoDB |
 | **[GymVerse](https://github.com/muhammadahmad545-code/gymverse)** | Gym platform for the web: trainer marketplace, programs, memberships, role-based access and an admin dashboard. **[Live demo](https://the-gymverse.vercel.app)** | Angular, Node.js, Express, MongoDB |
 
-## Basalt: eight offline Android apps
+## Basalt: offline Android apps
 
 One design, one update system, no accounts and no tracking. Three different stacks on purpose: React Native, Flutter and native Kotlin.
 
