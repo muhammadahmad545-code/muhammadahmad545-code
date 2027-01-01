@@ -5,6 +5,7 @@
 I build complete products: the web app, the API behind it and the mobile app in your hand.
 Associate Software Engineer at **DocNow EHR**, working on healthcare software. Software Engineering graduate of **PUCIT**, Lahore, Pakistan.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-See%20my%20work-C2410C?style=for-the-badge)](https://muhammad-ahmad.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Ahmad-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-ahmad-2a76b9274/)
 [![Nearchat](https://img.shields.io/github/v/release/muhammadahmad545-code/nearchat?style=for-the-badge&label=Try%20Nearchat&color=047857)](https://github.com/muhammadahmad545-code/nearchat/releases/latest)
 
@@ -49,4 +50,4 @@ Delivery  GitHub Actions · emulator end-to-end tests · signed releases
 
 ## Say hello
 
-I'm happy to talk about full-stack and mobile work: [LinkedIn](https://www.linkedin.com/in/muhammad-ahmad-2a76b9274/).
+I'm happy to talk about full-stack and mobile work: [my portfolio](https://muhammad-ahmad.pages.dev) or [LinkedIn](https://www.linkedin.com/in/muhammad-ahmad-2a76b9274/).
